@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GridNote 개인정보처리방침 (Privacy Policy)</title>
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="favicon.ico" alt="">GridNote</a>
+    <nav>
+      <a href="./">홈</a>
+      <a href="#en">English</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap doc">
+  <h1>GridNote 개인정보처리방침</h1>
+  <p class="meta">시행일: 2026년 12월 8일</p>
+
+  <p>BEOPSO JEON(이하 "개발자")은 Windows용 메모 프로그램 GridNote(이하 "GridNote")를 만들어 배포합니다.
+    이 방침은 GridNote가 어떤 정보를 다루고, 어디에 두고, 어떻게 쓰는지 설명합니다.</p>
+
+  <h2>1. 요약</h2>
+  <ul>
+    <li>개발자는 서버를 운영하지 않으며, 사용자의 메모나 개인정보를 받거나 저장하지 않습니다.</li>
+    <li>메모는 사용자의 PC와, 사용자가 연결한 경우 사용자 본인의 구글 드라이브에만 저장됩니다.</li>
+    <li>GridNote는 광고, 사용 통계 수집, 추적 도구를 쓰지 않습니다.</li>
+  </ul>
+
+  <h2>2. GridNote가 다루는 정보와 보관 위치</h2>
+  <table>
+    <tr><th>정보</th><th>쓰는 목적</th><th>보관 위치</th></tr>
+    <tr><td>메모 내용 (칸에 적은 글, 서식, 창 위치와 크기)</td><td>메모를 보여 주고 저장하기</td>
+      <td>사용자 PC (<code>%APPDATA%\GridNote</code>, 포터블은 프로그램 옆 <code>data</code> 폴더).
+        구글 드라이브에 연결한 경우 사용자 드라이브의 <code>GridNote</code> 폴더</td></tr>
+    <tr><td>연결한 구글 계정의 이메일 주소</td><td>어느 계정에 연결됐는지 표시하기</td><td>사용자 PC의 설정 파일</td></tr>
+    <tr><td>구글 로그인 토큰</td><td>매번 다시 로그인하지 않고 동기화하기</td>
+      <td>사용자 PC. Windows 데이터 보호(DPAPI)로 암호화해 두며, 구글 서버에만 보냅니다</td></tr>
+    <tr><td>자동 백업</td><td>실수로 지우거나 고친 메모 되살리기</td>
+      <td>사용자 PC (<code>%LOCALAPPDATA%\GridNote\backup</code>), 최근 14일치</td></tr>
+    <tr><td>오류 기록</td><td>문제 원인 찾기</td><td>사용자 PC의 <code>gridnote.log</code> (오류가 있을 때만)</td></tr>
+  </table>
+  <p>위 정보는 개발자에게 전송되지 않습니다.</p>
+
+  <h2>3. 구글 사용자 데이터</h2>
+  <ul>
+    <li>구글 드라이브 연결은 선택 기능입니다.</li>
+    <li>요청하는 권한: <code>https://www.googleapis.com/auth/drive.file</code> 하나뿐입니다.
+      이 권한으로는 GridNote가 만든 파일과 폴더에만 접근할 수 있으며, 드라이브의 다른 파일은 볼 수 없습니다.</li>
+    <li>접근하는 데이터: 사용자 드라이브의 <code>GridNote</code> 폴더와 그 안의 메모 파일(만들기, 읽기, 고치기, 휴지통으로 옮기기),
+      그리고 연결된 계정의 이메일 주소(표시용)입니다.</li>
+    <li>사용 목적: 사용자가 여러 PC에서 같은 메모를 보고 고칠 수 있게 하는 동기화 기능에만 씁니다.</li>
+    <li>전송: 사용자 PC와 구글 서버 사이에서만 HTTPS로 직접 주고받습니다.</li>
+    <li>공유: 구글 사용자 데이터를 제3자에게 제공하거나 판매하지 않고, 광고에 쓰지 않으며, 사람이 읽지 않고,
+      인공지능 모델 학습에 쓰지 않습니다.</li>
+    <li>GridNote가 Google API로부터 받은 정보를 사용하고 다른 앱으로 전송하는 것은 제한적 사용(Limited Use) 요구사항을 포함한
+      <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>을 따릅니다.</li>
+  </ul>
+
+  <h2>4. 보관 기간과 삭제</h2>
+  <ul>
+    <li>메모는 사용자가 지울 때까지 사용자 PC와 구글 드라이브에 남습니다. 자동 백업은 14일이 지나면 저절로 지워집니다.</li>
+    <li>메모 지우기: GridNote에서 삭제한 메모는 되살릴 수 있도록 '삭제한 메모'에 남습니다. 완전히 지우려면 GridNote의 데이터 폴더
+      (트레이 메뉴 → 데이터 폴더 열기)와 구글 드라이브의 <code>GridNote</code> 폴더를 지웁니다.</li>
+    <li>연결 끊기: GridNote 메모 목록의 '구글 드라이브'를 오른쪽 클릭해 <b>연결 끊기</b>를 누릅니다.</li>
+    <li>접근 권한 없애기: <a href="https://myaccount.google.com/permissions">구글 계정 → 타사 액세스</a>에서 GridNote를 골라
+      액세스 권한을 삭제합니다.</li>
+    <li>프로그램 제거: Windows 설정의 앱 목록에서 GridNote를 제거하며, 이때 데이터도 함께 지울 수 있습니다.</li>
+  </ul>
+
+  <h2>5. 제3자 제공과 처리 위탁</h2>
+  <p>개발자는 개인정보를 제3자에게 제공하거나 처리를 위탁하지 않습니다. 구글 드라이브는 사용자가 직접 연결하는 사용자 본인의
+    저장 공간이며, 구글 드라이브에 저장된 정보에는 <a href="https://policies.google.com/privacy">구글 개인정보처리방침</a>이 적용됩니다.</p>
+
+  <h2>6. 이용자의 권리</h2>
+  <p>GridNote가 다루는 정보는 모두 사용자의 PC와 사용자 본인의 구글 드라이브에 있으므로, 사용자는 언제든 직접 보고, 고치고,
+    지울 수 있습니다. 궁금한 점은 아래 연락처로 문의해 주세요.</p>
+
+  <h2>7. 아동의 개인정보</h2>
+  <p>GridNote는 아동을 대상으로 하지 않으며, 개발자는 아동을 포함한 어떤 사용자의 개인정보도 수집하지 않습니다.</p>
+
+  <h2>8. 개인정보 보호책임자와 문의</h2>
+  <p>BEOPSO JEON · <a href="mailto:like@songwoltech.com">like@songwoltech.com</a></p>
+
+  <h2>9. 방침의 변경</h2>
+  <p>이 방침이 바뀌면 이 페이지에 바뀜 내용과 시행일을 알립니다.</p>
+
+  <div class="lang" id="en" lang="en">
+    <h1>GridNote Privacy Policy</h1>
+    <p class="meta">Effective date: December 8, 2026</p>
+
+    <p>BEOPSO JEON ("the developer") makes and distributes GridNote, a note-taking app for Windows. This policy explains
+      what information GridNote handles, where it is kept and how it is used.</p>
+
+    <h2>1. Summary</h2>
+    <ul>
+      <li>The developer runs no servers and does not receive or store your notes or personal information.</li>
+      <li>Your notes are stored only on your PC and, if you connect it, in your own Google Drive.</li>
+      <li>GridNote contains no advertising, analytics or tracking.</li>
+    </ul>
+
+    <h2>2. Information GridNote handles and where it is kept</h2>
+    <table>
+      <tr><th>Information</th><th>Purpose</th><th>Where it is kept</th></tr>
+      <tr><td>Note content (cell text, formatting, window position and size)</td><td>Showing and saving your notes</td>
+        <td>Your PC (<code>%APPDATA%\GridNote</code>, or the <code>data</code> folder next to the portable app); if you connect
+          Google Drive, the <code>GridNote</code> folder in your Drive</td></tr>
+      <tr><td>Email address of the connected Google account</td><td>Showing which account is connected</td><td>Settings file on your PC</td></tr>
+      <tr><td>Google sign-in token</td><td>Syncing without signing in every time</td>
+        <td>Your PC, encrypted with Windows Data Protection (DPAPI); sent only to Google</td></tr>
+      <tr><td>Automatic backups</td><td>Recovering notes deleted or changed by mistake</td>
+        <td>Your PC (<code>%LOCALAPPDATA%\GridNote\backup</code>), last 14 days</td></tr>
+      <tr><td>Error log</td><td>Finding the cause of problems</td><td><code>gridnote.log</code> on your PC (only when errors occur)</td></tr>
+    </table>
+    <p>None of this information is sent to the developer.</p>
+
+    <h2>3. Google user data</h2>
+    <ul>
+      <li>Connecting Google Drive is optional.</li>
+      <li>Scope requested: only <code>https://www.googleapis.com/auth/drive.file</code>. With it GridNote can access only the files
+        and folders it creates; it cannot see any other files in your Drive.</li>
+      <li>Data accessed: the <code>GridNote</code> folder in your Drive and the note files in it (create, read, update, move to
+        trash), and the email address of the connected account (for display).</li>
+      <li>Use: only to provide the sync feature that lets you see and edit the same notes on several PCs.</li>
+      <li>Transfer: data goes directly between your PC and Google's servers over HTTPS.</li>
+      <li>Sharing: Google user data is not shared with or sold to third parties, not used for advertising, not read by
+        humans, and not used to train AI models.</li>
+      <li>GridNote's use and transfer to any other app of information received from Google APIs will adhere to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+        including the Limited Use requirements.</li>
+    </ul>
+
+    <h2>4. Retention and deletion</h2>
+    <ul>
+      <li>Notes stay on your PC and in your Google Drive until you delete them. Automatic backups are deleted after 14 days.</li>
+      <li>Notes deleted in GridNote are kept under "삭제한 메모" (Deleted notes) so they can be restored. To remove them
+        completely, delete GridNote's data folder (tray menu → 데이터 폴더 열기) and the <code>GridNote</code> folder in your Google Drive.</li>
+      <li>Disconnect: right-click "구글 드라이브" (Google Drive) in GridNote's note list and choose 연결 끊기 (Disconnect).</li>
+      <li>Revoke access: remove GridNote under <a href="https://myaccount.google.com/permissions">Google Account → Third-party access</a>.</li>
+      <li>Uninstall GridNote from Windows Settings → Apps; you can delete its data at the same time.</li>
+    </ul>
+
+    <h2>5. Third parties</h2>
+    <p>The developer does not provide personal information to third parties or entrust its processing to anyone. Google Drive
+      is your own storage that you connect yourself; information stored there is covered by the
+      <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+    <h2>6. Your rights</h2>
+    <p>All information GridNote handles is on your PC and in your own Google Drive, so you can view, change or delete it at
+      any time. For questions, contact us below.</p>
+
+    <h2>7. Children</h2>
+    <p>GridNote is not directed at children, and the developer does not collect personal information from anyone,
+      including children.</p>
+
+    <h2>8. Contact</h2>
+    <p>BEOPSO JEON · <a href="mailto:like@songwoltech.com">like@songwoltech.com</a></p>
+
+    <h2>9. Changes</h2>
+    <p>If this policy changes, the changes and the new effective date will be posted on this page.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    © 2026 BEOPSO JEON · <a href="./">GridNote 홈</a>
+  </div>
+</footer>
+
+</body>
+</html>
