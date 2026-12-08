@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GridNote - 칸으로 정리하는 Windows 메모</title>
+<meta name="description" content="GridNote는 엑셀처럼 칸(행·열)으로 쓰는 Windows용 스티커 메모예요. 구글 드라이브에 연결하면 여러 PC에서 같은 메모를 볼 수 있어요.">
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="favicon.ico" alt="">GridNote</a>
+    <nav>
+      <a href="#features">기능</a>
+      <a href="#google">구글 드라이브</a>
+      <a href="privacy.html">개인정보처리방침</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <h1>칸으로 정리하는<br>Windows 메모</h1>
+      <p class="lead">GridNote는 엑셀처럼 행과 열로 쓰는 스티커 메모예요. 트레이에서 바로 열고 닫고,
+        구글 드라이브에 연결하면 여러 PC에서 같은 메모를 보고 고칠 수 있어요.</p>
+      <div class="buttons">
+        <a class="btn primary" href="download/GridNoteSetup.exe">설치 파일 받기</a>
+        <a class="btn" href="download/GridNotePortable.zip">포터블 (zip)</a>
+      </div>
+      <p class="small">Windows 10 · 11 · 무료 · 관리자 권한 없이 설치돼요</p>
+      <p class="small">처음 실행할 때 'Windows의 PC 보호'가 보이면 <b>추가 정보 → 실행</b>을 누르세요.</p>
+    </div>
+    <div class="note" aria-hidden="true">
+      <div class="bar">가계부 <span>– □ ×</span></div>
+      <table>
+        <tr><th class="row"></th><th>A</th><th>B</th><th>C</th></tr>
+        <tr><th class="row">1</th><td>식비</td><td class="num">12,000</td><td></td></tr>
+        <tr><th class="row">2</th><td>교통</td><td class="num">3,500</td><td></td></tr>
+        <tr><th class="row">3</th><td>합계</td><td class="num sel">15,500</td><td></td></tr>
+        <tr><th class="row">4</th><td></td><td></td><td></td></tr>
+        <tr><th class="row">5</th><td></td><td></td><td></td></tr>
+      </table>
+    </div>
+  </div>
+
+  <section id="features">
+    <h2>기능</h2>
+    <ul class="features">
+      <li><b>칸으로 쓰는 메모</b><span>행·열 크기 조절, 시트 탭, 여러 칸 선택과 합계 표시</span></li>
+      <li><b>엑셀 같은 수식</b><span>SUM, IF, VLOOKUP 등 100여 개 함수와 셀 참조</span></li>
+      <li><b>빠르게 열고 닫기</b><span>Ctrl+Alt+G 보이기·숨기기, Ctrl+Alt+N 새 메모</span></li>
+      <li><b>서식과 표시 형식</b><span>글꼴·색·테두리·표 스타일, 숫자·날짜·통화 모양</span></li>
+      <li><b>편한 입력</b><span>자동 채우기, 정렬, 찾기·바꾸기, 복사·붙여넣기</span></li>
+      <li><b>내보내기</b><span>엑셀(xlsx)과 CSV 파일로 저장</span></li>
+      <li><b>여러 PC에서 같은 메모</b><span>구글 계정으로 연결하면 내 구글 드라이브에 저장</span></li>
+      <li><b>자동 백업</b><span>매일 PC에 백업해서 최근 14일치를 보관</span></li>
+    </ul>
+  </section>
+
+  <section id="google">
+    <h2>구글 드라이브 연결과 내 정보</h2>
+    <div class="box">
+      구글 드라이브 연결은 선택이에요. 연결하지 않으면 메모는 이 PC에만 저장돼요.
+      <ul>
+        <li>연결하면 <b>내 구글 드라이브</b>에 <code>GridNote</code> 폴더가 생기고, 구글 메모는 그 폴더에 저장돼요.</li>
+        <li>GridNote가 요청하는 권한은 <code>drive.file</code> 하나뿐이에요. <b>GridNote가 만든 파일만</b> 볼 수 있고,
+          드라이브에 있는 다른 파일은 볼 수 없어요.</li>
+        <li>메모는 내 PC와 내 구글 드라이브 사이에서만 오가요. GridNote에는 따로 서버가 없고, 만든 사람도 메모를 볼 수 없어요.</li>
+        <li>언제든 GridNote에서 <b>연결 끊기</b>를 하거나, <a href="https://myaccount.google.com/permissions">구글 계정의 타사 액세스</a>에서
+          GridNote의 접근 권한을 없앨 수 있어요.</li>
+      </ul>
+      <p style="margin:14px 0 0">자세한 내용은 <a href="privacy.html">개인정보처리방침</a>을 봐 주세요.</p>
+    </div>
+  </section>
+
+  <section id="english" lang="en">
+    <h2>About GridNote (English)</h2>
+    <p>GridNote is a free sticky-note app for Windows whose notes are grids of rows and columns, with spreadsheet-style
+      formulas. Notes stay on your PC. Optionally, you can sign in with your Google account to keep notes in a
+      <code>GridNote</code> folder in your own Google Drive and use the same notes on several PCs.</p>
+    <p>GridNote requests only the <code>https://www.googleapis.com/auth/drive.file</code> scope, so it can access only the
+      files and folders it creates. Your notes travel only between your PC and your own Google Drive; GridNote has no
+      server, and the developer cannot see your notes. See the <a href="privacy.html#en">Privacy Policy</a>.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    © 2026 BEOPSO JEON · 문의 <a href="mailto:like@songwoltech.com">like@songwoltech.com</a> ·
+    <a href="privacy.html">개인정보처리방침 (Privacy Policy)</a>
+  </div>
+</footer>
+
+</body>
+</html>
