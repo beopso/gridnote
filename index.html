@@ -60,13 +60,57 @@
       <li><b>내보내기</b><span>엑셀(xlsx)과 CSV 파일로 저장</span></li>
       <li><b>여러 PC에서 같은 메모</b><span>구글 계정으로 연결하면 내 구글 드라이브에 저장</span></li>
       <li><b>자동 백업</b><span>매일 PC에 백업해서 최근 14일치를 보관</span></li>
+      <li><b>사진 붙여넣기</b><span>사진·화면 캡처를 Ctrl+V로, 사진 파일은 끌어다 놓기로</span></li>
       <li><b>할 일 목록</b><span>대기 → 진행중 → 완료 상태 칸, 진행중은 굵게 · 완료는 취소선</span></li>
       <li><b>메모 목록</b><span>창 왼쪽 목록에서 메모를 탭처럼 골라 보기</span></li>
     </ul>
   </section>
 
+  <section id="photo">
+    <h2>사진 붙여넣기 <span style="font-size:14px;color:var(--muted);font-weight:400">새 기능</span></h2>
+    <div class="hero" style="padding:0">
+      <div>
+        <ul style="margin:0;padding-left:20px">
+          <li>사진이나 화면 캡처를 복사해서 <b>Ctrl+V</b>로 붙여 넣거나, 사진 파일을 메모로 <b>끌어다 놓으면</b> 돼요.</li>
+          <li>사진을 끌면 <b>옮겨지고</b>, 모서리를 끌면 <b>크기</b>가 바뀌어요. 더블클릭하면 크게 볼 수 있어요.</li>
+          <li>사진은 메모와 함께 저장돼요. 구글 드라이브로 연결한 다른 PC에서도 보이고, 엑셀(xlsx)로 내보낼 때도 들어가요.</li>
+          <li>큰 사진은 자동으로 줄여서 넣어요. 메모 하나에 모두 합쳐 3MB쯤, 큰 사진으로 10장 안팎까지 넣을 수 있어요.</li>
+        </ul>
+        <p class="small">여러 PC에서 같은 메모를 쓴다면 <b>모든 PC에 1.8.0 이상</b>을 설치하세요. 예전 버전에서 사진이 있는 메모를
+          고치면 사진이 빠진 채 저장돼요.</p>
+      </div>
+      <div class="note" aria-hidden="true">
+        <div class="bar">제주 여행 <span>– □ ×</span></div>
+        <div style="position:relative">
+          <table>
+            <tr><th class="row"></th><th>A</th><th>B</th><th>C</th></tr>
+            <tr><th class="row">1</th><td><b>날짜</b></td><td><b>한 일</b></td><td></td></tr>
+            <tr><th class="row">2</th><td>12-12</td><td>오름 오르기</td><td></td></tr>
+            <tr><th class="row">3</th><td></td><td></td><td></td></tr>
+            <tr><th class="row">4</th><td></td><td></td><td></td></tr>
+            <tr><th class="row">5</th><td></td><td></td><td></td></tr>
+            <tr><th class="row">6</th><td></td><td></td><td></td></tr>
+            <tr><th class="row">7</th><td></td><td></td><td></td></tr>
+          </table>
+          <svg viewBox="-4 -4 208 120" style="position:absolute;left:calc(34px + (100% - 34px) / 3 + 4px);bottom:12px;width:calc((100% - 34px) * 2 / 3 - 24px)">
+            <rect width="200" height="112" fill="#bfe0f5"/>
+            <circle cx="158" cy="28" r="13" fill="#ffd257"/>
+            <path d="M0 82 L48 34 L84 70 L118 44 L200 96 V112 H0 Z" fill="#7fb07a"/>
+            <path d="M0 96 L70 74 L136 98 L200 86 V112 H0 Z" fill="#5a9160"/>
+            <rect width="200" height="112" fill="none" stroke="#1a73e8" stroke-width="1.5"/>
+            <g fill="#fff" stroke="#1a73e8" stroke-width="1.2">
+              <rect x="-3" y="-3" width="6" height="6"/><rect x="97" y="-3" width="6" height="6"/><rect x="197" y="-3" width="6" height="6"/>
+              <rect x="-3" y="53" width="6" height="6"/><rect x="197" y="53" width="6" height="6"/>
+              <rect x="-3" y="109" width="6" height="6"/><rect x="97" y="109" width="6" height="6"/><rect x="197" y="109" width="6" height="6"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="todo">
-    <h2>할 일 목록 <span style="font-size:14px;color:var(--muted);font-weight:400">새 기능</span></h2>
+    <h2>할 일 목록</h2>
     <div class="hero" style="padding:0">
       <div>
         <ul style="margin:0;padding-left:20px">
@@ -131,7 +175,10 @@
     <p>GridNote requests only the <code>https://www.googleapis.com/auth/drive.file</code> scope, so it can access only the
       files and folders it creates. Your notes travel only between your PC and your own Google Drive; GridNote has no
       server, and the developer cannot see your notes. See the <a href="privacy.html#en">Privacy Policy</a>.</p>
-    <p>New in version 1.7: to-do lists. A status cell moves through 대기 (waiting), 진행중 (in progress) and 완료 (done)
+    <p>New in version 1.8: pictures. Paste a photo or screenshot with Ctrl+V, or drop picture files onto a note, then drag
+      to move or resize them. If you share notes between PCs, install 1.8.0 or later on all of them: an older version drops
+      the pictures when it saves a note.</p>
+    <p>Version 1.7 added to-do lists. A status cell moves through 대기 (waiting), 진행중 (in progress) and 완료 (done)
       with a click or the Space key; rows in progress turn bold and finished rows are struck through.</p>
     <p>GridNote is new and not yet code-signed, so Chrome, Edge or Windows SmartScreen may say the file is not commonly
       downloaded. In Chrome choose <b>Download suspicious file</b>; in Windows choose <b>More info → Run anyway</b>.</p>
